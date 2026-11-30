@@ -10,19 +10,19 @@ Recommended PR title: Draft docs freshness proposal: packages/docs/src/content/d
 
 ## Why this PR exists
 
-The document is marked as real-stale with high semantic impact and multiple code updates after the doc commit indicate significant potential outdatedness. This patch does not change the document content but flags the need for human review to update the documentation to reflect recent code changes as recommended by the Docs Librarian.
+The ADR-015 document is marked as real-stale with high semantic impact and multiple code updates after the last doc commit. The documentation likely does not reflect recent code changes. This proposal does not mutate the source but suggests a human review to update the documentation accordingly.
 
 ## Suggested PR body
 
 This draft PR should be opened only after a maintainer applies and validates the proposed documentation changes.
 
+# Advisory Note
+
+**This document is currently outdated. Recent code changes have occurred after the last documentation update, which may affect the accuracy and completeness of this ADR. Please review and update the content to reflect the latest implementation details and ensure all information is current.**
 
 ---
 
-> **Note:** This document has been identified as potentially outdated due to multiple code updates after the last documentation commit. A human review is required to update the documentation to reflect recent code changes and ensure accuracy.
-
----
-
+*This note is added to prompt maintainers to prioritize updating this ADR to maintain documentation quality and accuracy.*
 
 ## Suggested Docs Librarian comment
 
@@ -38,21 +38,21 @@ Human review required: `yes`
 
 ### Rationale
 
-The document is marked as real-stale with high semantic impact and multiple code updates after the doc commit indicate significant potential outdatedness. This patch does not change the document content but flags the need for human review to update the documentation to reflect recent code changes as recommended by the Docs Librarian.
+The ADR-015 document is marked as real-stale with high semantic impact and multiple code updates after the last doc commit. The documentation likely does not reflect recent code changes. This proposal does not mutate the source but suggests a human review to update the documentation accordingly.
 
 ### Proposed changes
 
-- Add a note at the end of the document to indicate that human review is required to update the documentation to reflect recent code changes.
+- Add a prominent advisory note at the top of the document indicating that the documentation is outdated and needs review to align with recent code changes.
 
 ### Patch proposal artifact
 
+# Advisory Note
+
+**This document is currently outdated. Recent code changes have occurred after the last documentation update, which may affect the accuracy and completeness of this ADR. Please review and update the content to reflect the latest implementation details and ensure all information is current.**
 
 ---
 
-> **Note:** This document has been identified as potentially outdated due to multiple code updates after the last documentation commit. A human review is required to update the documentation to reflect recent code changes and ensure accuracy.
-
----
-
+*This note is added to prompt maintainers to prioritize updating this ADR to maintain documentation quality and accuracy.*
 
 ## Maintainer checklist
 
