@@ -10,19 +10,24 @@ Recommended PR title: Draft docs freshness proposal: packages/docs/src/content/d
 
 ## Why this PR exists
 
-The ADR-015 document is marked as real-stale with high semantic impact and multiple code updates after the last doc commit. The documentation likely does not reflect recent code changes. This proposal does not mutate the source but suggests a human review to update the documentation accordingly.
+The document ADR-015 is marked as real-stale with high semantic impact and high confidence. Multiple code updates after the document commit strongly suggest the document is outdated and may mislead readers. A human review is recommended to thoroughly review and update the document to reflect the latest code changes. This proposal does not mutate the source file but adds a markdown advisory note for the Docs Librarian.
 
 ## Suggested PR body
 
 This draft PR should be opened only after a maintainer applies and validates the proposed documentation changes.
 
-# Advisory Note
+# Advisory Note for ADR-015: Deterministic freshness review tool
 
-**This document is currently outdated. Recent code changes have occurred after the last documentation update, which may affect the accuracy and completeness of this ADR. Please review and update the content to reflect the latest implementation details and ensure all information is current.**
+**Status:** Requires thorough human review
 
----
+**Reason:**
+- Document is classified as *real-stale* with *high semantic impact* and *high confidence*.
+- Multiple code updates after the document commit strongly suggest the document is outdated and may mislead readers.
 
-*This note is added to prompt maintainers to prioritize updating this ADR to maintain documentation quality and accuracy.*
+**Recommended Action:**
+- Thoroughly review and update the document to reflect the latest code changes.
+
+**Note:** This advisory is non-mutating and intended to guide the Docs Librarian in prioritizing manual updates.
 
 ## Suggested Docs Librarian comment
 
@@ -38,21 +43,26 @@ Human review required: `yes`
 
 ### Rationale
 
-The ADR-015 document is marked as real-stale with high semantic impact and multiple code updates after the last doc commit. The documentation likely does not reflect recent code changes. This proposal does not mutate the source but suggests a human review to update the documentation accordingly.
+The document ADR-015 is marked as real-stale with high semantic impact and high confidence. Multiple code updates after the document commit strongly suggest the document is outdated and may mislead readers. A human review is recommended to thoroughly review and update the document to reflect the latest code changes. This proposal does not mutate the source file but adds a markdown advisory note for the Docs Librarian.
 
 ### Proposed changes
 
-- Add a prominent advisory note at the top of the document indicating that the documentation is outdated and needs review to align with recent code changes.
+- Add a non-mutating advisory note in markdownArtifact recommending thorough human review and update of the document to reflect latest code changes.
 
 ### Patch proposal artifact
 
-# Advisory Note
+# Advisory Note for ADR-015: Deterministic freshness review tool
 
-**This document is currently outdated. Recent code changes have occurred after the last documentation update, which may affect the accuracy and completeness of this ADR. Please review and update the content to reflect the latest implementation details and ensure all information is current.**
+**Status:** Requires thorough human review
 
----
+**Reason:**
+- Document is classified as *real-stale* with *high semantic impact* and *high confidence*.
+- Multiple code updates after the document commit strongly suggest the document is outdated and may mislead readers.
 
-*This note is added to prompt maintainers to prioritize updating this ADR to maintain documentation quality and accuracy.*
+**Recommended Action:**
+- Thoroughly review and update the document to reflect the latest code changes.
+
+**Note:** This advisory is non-mutating and intended to guide the Docs Librarian in prioritizing manual updates.
 
 ## Maintainer checklist
 
